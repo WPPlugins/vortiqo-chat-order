@@ -1,0 +1,62 @@
+/* Vortiqo Chat Order – admin */
+.cobw-settings-wrap .cobw-tabs { margin-bottom: 0; }
+.cobw-settings-wrap .cobw-tab-panel { background: #fff; border: 1px solid #c3c4c7; border-top: 0; padding: 4px 20px 12px; }
+.cobw-settings-wrap .form-table th { width: 240px; }
+.cobw-settings-wrap textarea.code { font-family: Consolas, Monaco, monospace; }
+.cobw-repeater-row { display: flex; gap: 6px; margin-bottom: 6px; align-items: center; flex-wrap: wrap; }
+.cobw-repeater-row input[data-field="label"] { width: 240px; }
+.cobw-repeater-row input[data-field="number"] { width: 200px; }
+.cobw-fields-table { max-width: 720px; }
+.cobw-fields-table td, .cobw-fields-table th { vertical-align: middle; }
+.cobw-help-table code { white-space: normal; word-break: break-word; }
+.cobw-help-table td:first-child { width: 45%; }
+.cobw-help-steps li, .cobw-help-list li { margin-bottom: 6px; }
+.cobw-help-list { list-style: disc; padding-left: 20px; }
+
+.cobw-meta-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 4px 16px; }
+.cobw-meta-grid p { margin: 6px 0; }
+.cobw-meta-grid label { display: block; font-weight: 600; margin-bottom: 4px; }
+.cobw-meta-grid input[type="text"], .cobw-meta-grid input[type="number"], .cobw-meta-grid select { width: 100%; }
+.cobw-meta-grid .cobw-meta-check { align-self: end; padding-bottom: 6px; }
+.cobw-meta-grid .cobw-meta-check label { font-weight: 400; }
+.cobw-meta h4 { margin: 18px 0 4px; }
+.cobw-option-row { display: grid; grid-template-columns: 20px minmax(140px, 200px) 1fr auto auto; gap: 8px; align-items: start; padding: 8px; margin-bottom: 6px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 4px; }
+.cobw-option-row textarea { width: 100%; min-height: 34px; }
+.cobw-option-handle { cursor: move; color: #8c8f94; margin-top: 6px; }
+.cobw-option-req { white-space: nowrap; margin-top: 6px; }
+.cobw-remove-option { color: #b32d2e; margin-top: 6px; }
+@media (max-width: 782px) { .cobw-option-row { grid-template-columns: 1fr; } .cobw-option-handle { display: none; } }
+
+.cobw-gallery__list { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.cobw-gallery__list li { position: relative; width: 64px; height: 64px; margin: 0; cursor: move; }
+.cobw-gallery__list img { width: 64px; height: 64px; object-fit: cover; border-radius: 3px; display: block; }
+.cobw-gallery__remove, .cobw-single-image__clear { cursor: pointer; }
+.cobw-gallery__remove { position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; border-radius: 50%; border: 0; background: #b32d2e; color: #fff; line-height: 18px; padding: 0; font-size: 14px; }
+.cobw-single-image__preview img { max-width: 80px; height: auto; display: block; margin-bottom: 6px; border-radius: 3px; }
+.column-cobw_thumb { width: 52px; }
+.column-cobw_thumb img { width: 40px; height: 40px; object-fit: cover; border-radius: 3px; }
+.column-cobw_feat { width: 30px; }
+.cobw-star { color: #dba617; }
+.cobw-stock--instock { color: #1a7f37; }
+.cobw-stock--outofstock { color: #b32d2e; }
+.cobw-stock--preorder { color: #9a6700; }
+.cobw-price del { color: #8c8f94; }
+.cobw-price ins { text-decoration: none; }
+
+.cobw-status { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #f0f0f1; }
+.cobw-status--new { background: #d1e7ff; color: #0a4b78; }
+.cobw-status--confirmed { background: #fcf0d4; color: #7a5a00; }
+.cobw-status--shipped { background: #e5dcf7; color: #4b2a8a; }
+.cobw-status--completed { background: #d7f2de; color: #1a5e2c; }
+.cobw-status--cancelled { background: #f8d7da; color: #8a1f2b; }
+.cobw-order-items { margin-bottom: 16px; }
+.cobw-order-items tfoot th { text-align: right; }
+.cobw-order-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.cobw-order-customer th { text-align: left; padding: 3px 12px 3px 0; vertical-align: top; }
+@media (max-width: 960px) { .cobw-order-cols { grid-template-columns: 1fr; } }
+.post-type-cobw_order #minor-publishing { display: none; }
+.post-type-cobw_order #titlediv #title { pointer-events: none; background: #f6f7f7; }
+.cobw-import-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; max-width: 1100px; }
+.cobw-import-grid .card { max-width: none; margin-top: 12px; }
+.cobw-import-errors { list-style: disc; padding-left: 20px; }
+.cobw-credit { margin-top: 16px; color: #646970; }
